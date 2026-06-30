@@ -1,0 +1,1 @@
+Instalar la version de python 3.11.9 para poder usar tensorflow.
